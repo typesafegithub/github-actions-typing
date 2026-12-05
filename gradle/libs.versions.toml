@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotest = "6.2.7"
 ksp = "2.3.14"
 kaml = "0.104.0"
